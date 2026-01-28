@@ -1,5 +1,5 @@
 import { fetcher } from "@/lib/coingecko.actions";
-import { DataTable } from "@/components/DataTable";
+import DataTable from "@/components/DataTable";
 import Image from "next/image";
 import Link from "next/link";
 
